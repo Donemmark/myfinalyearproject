@@ -1,0 +1,2 @@
+# myfinalyearproject
+SMART SCHOOL ADMINISTRATION SYSTEM 
